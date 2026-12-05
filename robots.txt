@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 Disallow: /teste/
+Disallow: /conta/
+Disallow: /en/conta/
 Disallow: /noticias/premium-teste/
 Disallow: /noticias/_staging/
 
