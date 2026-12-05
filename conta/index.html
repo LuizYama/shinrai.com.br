@@ -211,6 +211,10 @@ legend{font:600 1rem var(--display);color:var(--navy);margin-bottom:12px;padding
 .kv dt{color:var(--muted)}.kv dd{margin:0;word-break:break-word}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
 .empty{color:var(--muted);padding:12px 0}
+.manage{margin:28px 0 0;text-align:right}.manage button{background:none;border:0;color:var(--muted);font:.85rem var(--body);text-decoration:underline;cursor:pointer;padding:4px}
+.bye{margin-top:20px;max-width:640px}.reasons{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.reasons .chk{margin:4px 0}
+.f textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:1rem var(--body);resize:vertical}
+@media (max-width:640px){.reasons{grid-template-columns:1fr}}
 .skel{height:14px;border-radius:7px;background:linear-gradient(90deg,var(--soft),var(--line),var(--soft));background-size:200% 100%;animation:sk 1.2s linear infinite;margin:12px 0}
 @keyframes sk{to{background-position:-200% 0}}
 </style>
@@ -348,9 +352,20 @@ legend{font:600 1rem var(--display);color:var(--navy);margin-bottom:12px;padding
         <div class="hello"><div><h1>Minha conta</h1></div></div>
         <div class="acct">
           <div class="panel"><h2>Assinatura</h2><dl class="kv" id="ac-sub"></dl>
-            <div class="row"><button class="btn quiet" type="button" id="ac-cancel" hidden></button></div><div class="msg" id="ac-msg" hidden role="status"></div></div>
+            <div class="msg" id="ac-msg" hidden role="status"></div></div>
           <div class="panel"><h2>Seus dados</h2><dl class="kv" id="ac-cad"></dl><div class="row"><button class="btn quiet" type="button" data-edit>Editar cadastro</button></div></div>
         </div>
+        <p class="manage" id="ac-manage" hidden><button type="button" id="ac-open">Gerenciar ou encerrar assinatura</button></p>
+        <form class="panel bye" id="bye" hidden>
+          <h2>Antes de você ir</h2>
+          <p class="why" style="margin:4px 0 16px">Responder é opcional e nos ajuda a melhorar. Você pode encerrar sem responder.</p>
+          <fieldset><legend>Por que você está cancelando?</legend>
+            <div class="reasons"><label class="chk"><input type="radio" name="motivo" value="Está caro para mim"><span>Está caro para mim</span></label><label class="chk"><input type="radio" name="motivo" value="Não uso o suficiente"><span>Não uso o suficiente</span></label><label class="chk"><input type="radio" name="motivo" value="Não encontrei o conteúdo que precisava"><span>Não encontrei o conteúdo que precisava</span></label><label class="chk"><input type="radio" name="motivo" value="Problema técnico no site"><span>Problema técnico no site</span></label><label class="chk"><input type="radio" name="motivo" value="Mudei de área ou de empresa"><span>Mudei de área ou de empresa</span></label><label class="chk"><input type="radio" name="motivo" value="Outro motivo"><span>Outro motivo</span></label></div></fieldset>
+          <div class="f"><label for="bye-com">Quer contar mais?</label><textarea id="bye-com" rows="3" maxlength="2000"></textarea></div>
+          <div class="f"><label for="bye-sug">O que poderíamos melhorar no serviço ou no sistema?</label><textarea id="bye-sug" rows="3" maxlength="2000"></textarea></div>
+          <p class="why">Sem multa. O acesso continua até o fim do período já pago.</p>
+          <div class="row"><button class="btn quiet" type="submit" id="bye-go">Confirmar cancelamento</button><button class="btn gold" type="button" id="bye-stay">Continuar assinante</button></div>
+        </form>
       </section>
     </div>
   </div>
@@ -495,12 +510,14 @@ function account(){const a=S.ass||{},c=S.cli||{};const kv=(k,v)=>v?`<dt>${k}</dt
   const ate=a.acesso_ate?new Date(a.acesso_ate):null;
   $('ac-sub').innerHTML=kv(T.k.status,T.st[a.status]||a.status)+kv(T.k.plano,a.plano?T[a.plano]:'')+(a.status==='authorized'&&a.next_payment_date?kv(T.next,fmtDate(a.next_payment_date)):'')+(a.status==='cancelled'&&ate?kv(T.until,fmtDate(ate)):'')+kv('E-mail',S.session.user.email);
   $('ac-cad').innerHTML=kv(T.k.nome,c.nome)+kv('CPF',c.cpf)+kv(T.k.cel,c.celular)+kv(T.k.end,[c.logradouro&&c.logradouro+', '+c.numero,c.complemento,c.bairro,c.cidade&&c.cidade+' / '+c.uf,c.cep].filter(Boolean).join(' · '));
-  const b=$('ac-cancel');b.hidden=a.status!=='authorized';b.textContent=T.cancel1;b.dataset.ok=''}
-$('ac-cancel').addEventListener('click',async()=>{const b=$('ac-cancel');
-  if(!b.dataset.ok){b.dataset.ok='1';b.textContent=T.cancel2;msg($('ac-msg'),T.cancelinfo);return}
-  b.disabled=true;const d=await fn({cancelar:true});b.disabled=false;
-  msg($('ac-msg'),d.cancelado?T.cancelled:(d.error||T.payfail),d.cancelado?'good':'bad');if(d.cancelado)load()});
-
+  $('ac-manage').hidden=a.status!=='authorized';$('bye').hidden=true}
+$('ac-open').addEventListener('click',()=>{$('bye').hidden=false;$('ac-manage').hidden=true;$('bye').scrollIntoView({behavior:'smooth',block:'start'})});
+$('bye-stay').addEventListener('click',()=>{$('bye').hidden=true;$('ac-manage').hidden=false});
+$('bye').addEventListener('submit',async e=>{e.preventDefault();const b=$('bye-go');b.disabled=true;
+  const fd=new FormData(e.target);const motivo=fd.get('motivo')||null,com=$('bye-com').value.trim()||null,sug=$('bye-sug').value.trim()||null;
+  if(motivo||com||sug){try{await SB.from('cancelamentos').insert({user_id:S.session.user.id,motivo,comentario:com,sugestao:sug,plano:(S.ass||{}).plano||null})}catch(err){}}
+  const d=await fn({cancelar:true});b.disabled=false;
+  msg($('ac-msg'),d.cancelado?T.cancelled:(d.error||T.payfail),d.cancelado?'good':'bad');if(d.cancelado){$('bye').hidden=true;load()}});
 /* ---------- roteamento por situação ---------- */
 function access(){const a=S.ass;if(!a)return false;if(a.status==='authorized')return true;
   return a.status==='cancelled'&&a.acesso_ate&&new Date(a.acesso_ate)>new Date()}
