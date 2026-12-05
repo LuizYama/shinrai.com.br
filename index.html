@@ -280,11 +280,58 @@ footer a:hover{color:var(--blue)}
 .legal .wrap{padding-block:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:.78rem}
 [hidden]{display:none!important}
 </style>
+<meta property="og:image" content="https://shinrai.com.br/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shinrai Pharma: inteligência regulatória ANVISA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shinrai.com.br/og.jpg">
+<script>try{var s=localStorage.getItem('shinrai_tema');if(s==='dark'||s==='light')document.documentElement.dataset.theme=s}catch(e){}</script>
+<style>
+/* ---- revisão de marketing 2026-12-05 ---- */
+.brand small{white-space:nowrap}
+@media (max-width:520px){header.top .actions .btn.grn{display:none}}
+.thm{display:inline-grid;place-items:center;width:38px;height:38px;flex:none;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;padding:0}
+.thm:hover{border-color:var(--blue)}
+.thm svg{width:18px;height:18px}
+.thm .moon{display:none}
+:root[data-theme="dark"] .thm .sun{display:none}:root[data-theme="dark"] .thm .moon{display:block}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .thm .sun{display:none}:root:not([data-theme="light"]) .thm .moon{display:block}}
+.inaug{background-size:200% 100%;animation:inaugbg 12s ease-in-out infinite alternate}
+@keyframes inaugbg{to{background-position:100% 0}}
+.inaug .short{display:none}
+@media (max-width:600px){.inaug .long{display:none}.inaug .short{display:inline}.inaug .wrap{flex-wrap:nowrap!important;gap:8px!important;font-size:.84rem!important;padding-block:8px!important}.inaug a.go{padding:5px 10px;font-size:.8rem}.inaug .tagi{display:none}}
+#pulse{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.bulletin .bh b{display:inline-flex;align-items:center;gap:8px}
+.live{display:inline-flex;align-items:center;gap:5px;font-family:var(--mono,monospace);font-size:.66rem;letter-spacing:.1em;color:#7CF0B5}
+.live i{flex:none;width:7px;height:7px;border-radius:50%;background:#51BB8A;box-shadow:0 0 0 0 rgba(81,187,138,.7);animation:livep 1.8s infinite}
+@keyframes livep{70%{box-shadow:0 0 0 8px rgba(81,187,138,0)}100%{box-shadow:0 0 0 0 rgba(81,187,138,0)}}
+html.anim .bulletin .acts li{opacity:0;transform:translateX(14px);transition:opacity .5s ease,transform .5s ease}
+html.anim .bulletin.in .acts li{opacity:1;transform:none}
+html.anim .bulletin.in .acts li:nth-child(2){transition-delay:.25s}html.anim .bulletin.in .acts li:nth-child(3){transition-delay:.5s}html.anim .bulletin.in .acts li:nth-child(4){transition-delay:.75s}
+.bulletin{position:relative;overflow:hidden}
+html.anim .bulletin::after{content:"";position:absolute;left:0;right:0;top:-30%;height:30%;background:linear-gradient(180deg,transparent,rgba(81,187,138,.10),transparent);animation:scan 6s linear infinite;pointer-events:none}
+@keyframes scan{to{top:130%}}
+html.anim .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+html.anim .rv.in{opacity:1;transform:none}
+.btn.lockb,.btn.grn{position:relative;overflow:hidden}
+html.anim .btn.lockb::after,html.anim .btn.grn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,70%{left:-60%}100%{left:130%}}
+html.anim .card,html.anim .plan{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+html.anim .card:hover,html.anim .plan:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(9,45,71,.12)}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;justify-content:space-between;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.share h3{margin:0 0 4px}.share p{margin:0;color:var(--muted)}
+.follow .sb,.share .sb{display:flex;gap:8px;flex-wrap:wrap}
+.follow .sb a,.share .sb a,.share .sb button{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 .88rem var(--body);text-decoration:none;cursor:pointer}
+.follow .sb a:hover,.share .sb a:hover,.share .sb button:hover{border-color:var(--green)}
+.follow svg,.share svg{width:16px;height:16px}
+@media (max-width:600px){.live b,.live .lt{display:none}}
+@media (prefers-reduced-motion:reduce){.inaug,.live i{flex:none;animation:none}#pulse{display:none}}
+</style>
 </head>
 <body>
 
 
-<style>.inaug{background:linear-gradient(90deg,#092D47,#2363A0 55%,#51BB8A);color:#fff}.inaug .wrap{display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap;padding-block:10px;text-align:center;font-size:.92rem}.inaug b{font-family:var(--display);letter-spacing:.02em}.inaug s{opacity:.75}.inaug .tagi{background:#f2c14e;color:#092D47;font-weight:700;font-size:.72rem;letter-spacing:.08em;padding:3px 8px;border-radius:99px}.inaug a.go{background:#fff;color:#092D47;font-weight:700;padding:6px 14px;border-radius:99px;text-decoration:none;white-space:nowrap}.inaug a.go:hover{background:#f2c14e}</style><div class="inaug" role="region" aria-label="Inauguração Shinrai Premium"><div class="wrap"><span class="tagi">INAUGURAÇÃO</span><span><b>Shinrai Premium</b> por <s>R$ 29,90</s> <b>R$ 19,90/mês</b> para os primeiros assinantes, preço garantido enquanto você for assinante.</span><a class="go" href="#conta">Quero o preço de inauguração</a></div></div>
+<style>.inaug{background:linear-gradient(90deg,#092D47,#2363A0 55%,#51BB8A);color:#fff}.inaug .wrap{display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap;padding-block:10px;text-align:center;font-size:.92rem}.inaug b{font-family:var(--display);letter-spacing:.02em}.inaug s{opacity:.75}.inaug .tagi{background:#f2c14e;color:#092D47;font-weight:700;font-size:.72rem;letter-spacing:.08em;padding:3px 8px;border-radius:99px}.inaug a.go{background:#fff;color:#092D47;font-weight:700;padding:6px 14px;border-radius:99px;text-decoration:none;white-space:nowrap}.inaug a.go:hover{background:#f2c14e}</style><div class="inaug" role="region" aria-label="Inauguração Shinrai Premium"><div class="wrap"><span class="tagi">INAUGURAÇÃO</span><span class="long"><b>Shinrai Premium</b> por <s>R$ 29,90</s> <b>R$ 19,90/mês</b> para os primeiros assinantes, preço garantido enquanto você for assinante.</span><span class="short"><b>Premium</b> <s>R$ 29,90</s> <b>R$ 19,90/mês</b> na inauguração</span><a class="go" href="#conta"><span class="long">Quero o preço de inauguração</span><span class="short">Assinar</span></a></div></div>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="Shinrai Pharma, início">
@@ -300,6 +347,7 @@ footer a:hover{color:var(--blue)}
       <a href="#manual" data-v="manual">Manual</a>
     </nav>
     <div class="actions">
+      <button class="thm" type="button" id="thm" aria-label="Alternar tema claro e escuro" title="Tema claro ou escuro"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
       <a class="btn lang" href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a>
       <a class="btn ghost" href="#conta" id="nav-conta">Entrar</a>      <a class="btn grn" href="#premium">Seja Premium</a>
     </div>
@@ -327,7 +375,7 @@ footer a:hover{color:var(--blue)}
         </div>
       </div>
       <div class="bulletin" aria-label="Resumo do Diário Oficial da semana">
-        <div class="bh"><b>Monitor DOU · Seção 1</b><span>semana 23–30/11/2026</span></div>
+        <div class="bh"><b><span class="live"><i></i><span class="lt">AO VIVO</span></span>Monitor DOU · Seção 1</b><span>semana 23–30/11/2026</span></div>
         <div class="counts">
           <div><b>11</b><span>registros novos</span></div>
           <div><b>2</b><span>indeferimentos</span></div>
@@ -359,7 +407,7 @@ footer a:hover{color:var(--blue)}
         <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16M4 12h16M4 19h10"/></svg></div>
           <div class="body"><span class="num">3.578</span><h3>Acervo de normas ANVISA</h3><p>RDCs, INs e portarias de 1966 até hoje, por área e finalidade.</p><div class="tags"><span class="tag free">Gratuito: últimas normas</span><span class="tag prem">Premium: busca completa</span></div></div></div>
         <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-5a3 3 0 0 0-3 3"/><path d="M20 4v14h-6"/></svg></div>
-          <div class="body"><h3>Manual regulatório</h3><p>Normas por finalidade (registro, BPF, AFE...), com linha do tempo e o antes e depois de cada mudança.</p><div class="tags"><span class="tag prem">Premium</span><span class="tag soon">Em construção</span></div></div></div>
+          <div class="body"><h3>Manual regulatório</h3><p>Normas por finalidade (registro, BPF, AFE...), com linha do tempo e o antes e depois de cada mudança.</p><div class="tags"><span class="tag prem">Premium</span><span class="tag free">Prévia grátis</span></div></div></div>
       </div>
     </div>
   </div>
@@ -380,7 +428,7 @@ footer a:hover{color:var(--blue)}
     <div class="wrap">
       <div class="sec-head"><span class="eyebrow">Notícias recentes</span><h2>O que mudou nesta semana</h2></div>
       <div class="grid g3" id="homeNews"></div>
-      <p style="margin-top:22px"><a href="#noticias">Ver todas as notícias →</a></p>
+      <p style="margin-top:22px;display:flex;gap:10px 24px;flex-wrap:wrap"><a href="#noticias">Ver todas as notícias da ANVISA →</a><a href="/noticias/">Radar Pharma: notícias diárias do mercado →</a></p>
     </div>
   </div>
 
@@ -417,6 +465,15 @@ footer a:hover{color:var(--blue)}
       </form>
     </div>
   </div>
+<div class="band" style="padding-block:0 8px"><div class="wrap" style="margin-top:28px"><div class="share">
+  <div><h3>Conhece alguém que vive de ANVISA?</h3><p>Compartilhe a Shinrai com sua equipe. As notícias são gratuitas, todo dia.</p></div>
+  <div class="sb">
+    <a href="https://wa.me/?text=Intelig%C3%AAncia%20regulat%C3%B3ria%20ANVISA%20toda%20semana%2C%20gr%C3%A1tis%3A%20https%3A%2F%2Fshinrai.com.br%2F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fshinrai.com.br%2F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>LinkedIn</a>
+    <button type="button" class="cplink" data-ok="Link copiado!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg>Copiar link</button>
+  </div>
+</div></div>
+</div>
 </section>
 
 <!-- ============ SERVIÇOS ============ -->
@@ -453,9 +510,13 @@ footer a:hover{color:var(--blue)}
         <div class="items" id="newsList"></div>
         <aside class="side">
           <div class="card">
-            <h3>Acompanhe a Shinrai</h3>
-            <p>Publicamos o resumo semanal também no LinkedIn.</p>
-            <a class="btn pri" href="https://www.linkedin.com/company/111742055/" target="_blank" rel="noopener">Seguir no LinkedIn</a>
+            <h3>Acompanhe todo dia</h3>
+            <p>Notícias do mercado farmacêutico e da ANVISA no seu feed.</p>
+            <div class="follow"><div class="sb">
+              <a href="https://www.linkedin.com/company/111742055/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>LinkedIn</a>
+              <a href="https://www.instagram.com/shinrai.pharma/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Instagram</a>
+              <a href="/noticias/feed.xml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.5" fill="currentColor"/></svg>RSS</a>
+            </div></div>
           </div>
           <div class="card adslot" style="border-style:dashed"><span class="ref">PUBLICIDADE · ESPAÇO DISPONÍVEL</span><h3>Anuncie para quem decide no setor farmacêutico</h3><p>Indústrias, importadoras, distribuidoras e profissionais de assuntos regulatórios leem a Shinrai toda semana.</p><a class="btn ghost" href="https://wa.me/5511958822930?text=Ol%C3%A1%2C%20quero%20anunciar%20no%20site%20da%20Shinrai">Quero anunciar</a></div>
           <div class="card" style="border-color:var(--lock)">
@@ -470,6 +531,14 @@ footer a:hover{color:var(--blue)}
   </div>
 </section>
 
+<div class="wrap" style="margin-block:0 48px"><div class="share">
+  <div><h3>Conhece alguém que vive de ANVISA?</h3><p>Compartilhe a Shinrai com sua equipe. As notícias são gratuitas, todo dia.</p></div>
+  <div class="sb">
+    <a href="https://wa.me/?text=Intelig%C3%AAncia%20regulat%C3%B3ria%20ANVISA%20toda%20semana%2C%20gr%C3%A1tis%3A%20https%3A%2F%2Fshinrai.com.br%2F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fshinrai.com.br%2F" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>LinkedIn</a>
+    <button type="button" class="cplink" data-ok="Link copiado!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1-1"/></svg>Copiar link</button>
+  </div>
+</div></div>
 <!-- ============ REGULATÓRIOS ============ -->
 <section class="view" id="v-regulatorios">
   <div class="band">
@@ -662,13 +731,13 @@ md.addEventListener('click',e=>{if(e.target===md||e.target.closest('[data-close]
 <section class="view" id="v-premium">
   <div class="band">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow">Seja Premium</span><h2>Todas as nossas análises num só lugar</h2><p class="lead">Notícias continuam gratuitas. O Premium libera as análises regulatórias completas e os painéis completos de registros e de normas. Filtros, manual e relatórios chegam em breve, sem custo extra para assinantes.</p></div>
+      <div class="sec-head"><span class="eyebrow">Seja Premium</span><h2>Todas as nossas análises num só lugar</h2><p class="lead">Notícias continuam gratuitas. O Premium libera as análises regulatórias completas e os painéis completos de registros e de normas. Filtros e relatórios chegam em breve, sem custo extra para assinantes.</p></div>
       <div class="plans">
         <div class="plan">
           <span class="tag free">Gratuito</span>
           <div class="p">R$ 0</div>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Notícias semanais do DOU</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Notícias diárias do mercado farmacêutico e semanais do DOU</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Resumo dos painéis</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Início das análises regulatórias</li>
           </ul>
@@ -682,7 +751,7 @@ md.addEventListener('click',e=>{if(e.target===md||e.target.closest('[data-close]
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Análises regulatórias completas</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Painéis completos de registros e de normas, atualizados toda segunda</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Painéis com filtros por empresa, princípio ativo e período (em breve)</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Manual regulatório com antes e depois (em breve)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Manual regulatório completo, com antes e depois</li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5 9-10"/></svg>Relatórios mensal, semestral e anual (em breve)</li>
           </ul>
           <a class="btn lockb" href="#conta">Assinar por R$ 19,90/mês</a>
@@ -850,6 +919,53 @@ route();
   $('ct-sub').addEventListener('click',assinar('mensal')); $('ct-sub-anual').addEventListener('click',assinar('anual'));
   sb.auth.onAuthStateChange((ev)=>{if(ev==='SIGNED_IN'&&/[?&]entrar=1/.test(location.search)){history.replaceState(null,'',location.pathname+'#conta');window.dispatchEvent(new HashChangeEvent('hashchange'))}render()});
   render();
+})();
+</script>
+<script>
+(()=>{
+  const root=document.documentElement;
+  // tema claro/escuro
+  const b=document.getElementById('thm');
+  if(b)b.addEventListener('click',()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('shinrai_tema',root.dataset.theme)}catch(e){}
+    if(typeof drawMol==='function')try{drawMol()}catch(e){}});
+  // copiar link
+  document.querySelectorAll('.cplink').forEach(x=>x.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.origin+location.pathname)}catch(e){}
+    const o=x.innerHTML;x.textContent=x.dataset.ok;setTimeout(()=>{x.innerHTML=o},1800)}));
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  root.classList.add('anim');
+  // surgir na rolagem
+  const sel='.sec-head,.mon .card,.cases > *,.items > *,.plan,.kpis > *,.faq details,.founder,.share,.article';
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  const watch=()=>document.querySelectorAll(sel).forEach(el=>{if(!el.classList.contains('rv')){el.classList.add('rv');io.observe(el)}});
+  watch();addEventListener('hashchange',()=>setTimeout(watch,50));
+  // Monitor DOU ao vivo
+  const bl=document.querySelector('.bulletin');
+  if(bl){const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){bl.classList.add('in');io2.disconnect()}}));io2.observe(bl)}
+  // números que contam
+  const en=root.lang&&root.lang.startsWith('en');
+  const fmt=n=>n.toLocaleString(en?'en-US':'pt-BR');
+  const nums=[...document.querySelectorAll('.proof b,.bulletin .counts b,.mon .num')].filter(el=>/^\d[\d.,]*\+?$/.test(el.textContent.trim()));
+  const io3=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io3.unobserve(e.target);const el=e.target,txt=el.textContent.trim(),plus=txt.endsWith('+')?'+':'',
+    end=parseInt(txt.replace(/\D/g,''),10);if(!end)return;const t0=performance.now(),d=1400;
+    const step=t=>{const k=Math.min(1,(t-t0)/d),v=Math.round(end*(1-Math.pow(1-k,3)));el.textContent=fmt(v)+plus;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+  nums.forEach(n=>io3.observe(n));
+  // rede molecular viva no topo: sinais percorrendo as ligações
+  const hero=document.querySelector('.hero');if(!hero)return;
+  const c=document.createElement('canvas');c.id='pulse';c.setAttribute('aria-hidden','true');hero.insertBefore(c,hero.firstChild.nextSibling);
+  const x=c.getContext('2d');let W=0,H=0,P=[],run=true;
+  const size=()=>{const r=hero.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+    const n=Math.round(Math.min(46,W*H/26000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:1.4+Math.random()*1.8}))};
+  size();addEventListener('resize',size);
+  new IntersectionObserver(es=>{run=es[0].isIntersecting;if(run)requestAnimationFrame(frame)}).observe(hero);
+  const col=()=>getComputedStyle(root).getPropertyValue('--green').trim()||'#51BB8A';
+  function frame(){if(!run)return;x.clearRect(0,0,W,H);const g=col();
+    for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+    for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],q=P[j],dx=a.x-q.x,dy=a.y-q.y,dd=dx*dx+dy*dy;
+      if(dd<130*130){x.globalAlpha=(1-Math.sqrt(dd)/130)*.35;x.strokeStyle=g;x.lineWidth=1;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(q.x,q.y);x.stroke()}}
+    x.globalAlpha=.8;x.fillStyle=g;for(const p of P){x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill()}
+    x.globalAlpha=1;requestAnimationFrame(frame)}
+  requestAnimationFrame(frame);
 })();
 </script>
 </body>
