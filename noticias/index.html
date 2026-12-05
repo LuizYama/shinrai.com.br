@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notícias | Shinrai Pharma</title>
+<meta name="description" content="Notícias da indústria farmacêutica e atualizações regulatórias da Anvisa comentadas pela Shinrai Pharma.">
+<link rel="canonical" href="https://shinrai.com.br/noticias/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Notícias">
+<meta property="og:description" content="Notícias da indústria farmacêutica e atualizações regulatórias da Anvisa comentadas pela Shinrai Pharma.">
+<meta property="og:url" content="https://shinrai.com.br/noticias/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="alternate" type="application/rss+xml" title="Radar Pharma | Shinrai" href="https://shinrai.com.br/noticias/feed.xml">
+<link rel="icon" type="image/png" href="https://shinrai.com.br/noticias/assets/shield.png">
+<style>
+:root{--navy:#092D47;--blue:#2363A0;--green:#51BB8A;--grey:#55687A;--bg:#F5F8FA;--line:#DCE5EC;--tint:#EAF2F8;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font-family:'IBM Plex Sans',"Segoe UI",system-ui,sans-serif;color:#0E2233;background:var(--bg);line-height:1.6}
+h1,h2,h3{font-family:'Sora',"Segoe UI",system-ui,sans-serif;color:var(--navy);letter-spacing:-.01em;text-wrap:balance}
+a{color:var(--blue)}
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hwrap{max-width:1080px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));height:64px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-family:'Sora',system-ui,sans-serif;font-weight:700}
+.brand img{height:34px;width:auto}
+.top nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+.top nav a{color:#0E2233;text-decoration:none;font-size:.9rem;font-weight:500;padding:7px 11px;border-radius:8px}
+.top nav a:hover{background:var(--tint)}.top nav a.on{color:var(--blue);background:var(--tint)}
+@media (max-width:760px){.top nav a.opt{display:none}.brand span{display:none}}
+main,.fwrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{padding-top:36px;padding-bottom:24px}
+main.article{max-width:760px}
+.kicker{font-family:'IBM Plex Mono',ui-monospace,monospace;color:var(--green);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(1.7rem,3.6vw,2.3rem);line-height:1.2;margin:.3em 0 .4em}
+.act{color:var(--grey);margin:0 0 1.5em}
+img.card{width:100%;max-width:540px;border-radius:12px;display:block;margin:0 0 1.5em;border:1px solid var(--line)}
+.body p{margin:0 0 1em}.body ul{padding-left:1.2em}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:.7em 1.2em;border-radius:8px;text-decoration:none;font-weight:600;margin:.5em .5em .5em 0}
+.btn.alt{background:var(--green);color:#06261A}
+.note{font-size:.85rem;color:var(--grey);border-top:1px solid var(--line);margin-top:2em;padding-top:1em}
+ul.list{list-style:none;padding:0;display:flex;flex-direction:column;gap:12px}
+ul.list li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:1em 1.2em}
+ul.list a{color:var(--navy);font-weight:600;text-decoration:none;font-family:'Sora',system-ui,sans-serif}ul.list a:hover{color:var(--blue)}
+ul.list small{color:var(--grey);display:block}
+footer{background:#fff;border-top:1px solid var(--line);margin-top:2.5em;color:var(--grey);font-size:.85rem}
+.fwrap{padding-top:22px;padding-bottom:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--grey);text-decoration:none}footer a:hover{color:var(--blue)}
+
+.chip{display:inline-block;color:#fff;font-family:'IBM Plex Mono',monospace;font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.hook{font-family:'Sora',system-ui,sans-serif;font-weight:700;font-size:clamp(2.2rem,7vw,3.6rem);line-height:1;margin:.35em 0 .1em}
+.teaser{font-size:1.15rem;color:#33475B;border-left:4px solid var(--c);padding-left:14px;margin:0 0 1.4em}
+.why{background:#fff;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:12px;padding:1em 1.3em;margin:1.6em 0}
+.why h2{font-size:1.1rem;margin:.2em 0 .5em}.why ul{margin:0;padding-left:1.2em}
+.src{font-size:.9rem;color:var(--grey)}.src a{word-break:break-word}
+.more{margin-top:2.2em}.more h2{font-size:1.25rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;padding:0;list-style:none}
+.grid li{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.grid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.grid .in{padding:.8em 1em 1em}.grid a{color:var(--navy);text-decoration:none;font-family:'Sora',system-ui,sans-serif;font-weight:600;line-height:1.3}
+.grid a:hover{color:var(--blue)}.grid small{display:block;color:var(--grey);margin-top:.4em}
+.ad{margin:1.8em 0;text-align:center}.ad small{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);margin-bottom:.3em}
+.sponsor{background:repeating-linear-gradient(135deg,#fff,#fff 12px,#F2F6F9 12px,#F2F6F9 24px);border:1px dashed #B8C7D3;border-radius:12px;padding:1.1em 1.2em;display:flex;flex-direction:column;align-items:center;gap:.4em}
+.sponsor b{font-family:'Sora',system-ui,sans-serif;color:var(--navy)}.sponsor a{font-weight:600}
+.share{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:1.4em 0}.share a{background:var(--tint);padding:6px 12px;border-radius:999px;text-decoration:none;font-weight:500;font-size:.9rem}
+
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:.4em 0 1.2em}
+.tabs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font:500 .85rem 'IBM Plex Sans',system-ui,sans-serif;cursor:pointer;color:#0E2233}
+.tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px}
+.hero{display:block;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(9,45,71,.18);transition:transform .15s}
+.hero:hover{transform:translateY(-3px)}.hero img{width:100%;height:auto;display:block}
+@media (max-width:760px){.top3{grid-template-columns:1fr}}
+.daybar{font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);margin:1.6em 0 .6em;border-bottom:1px solid var(--line);padding-bottom:.4em}
+#mais{margin:1.2em 0}
+.secao{margin-top:2.4em}
+</style><style></style>
+</head>
+<body>
+<header class="top"><div class="hwrap">
+<a class="brand" href="https://shinrai.com.br/"><img src="https://shinrai.com.br/noticias/assets/shield.png" alt="" width="54" height="56"><span>Shinrai Pharma</span></a>
+<nav aria-label="Principal"><a class="opt" href="https://shinrai.com.br/#inicio">Início</a><a href="https://shinrai.com.br/noticias/">Notícias</a><a href="https://shinrai.com.br/noticias/painel-registros/">Registros</a><a href="https://shinrai.com.br/noticias/painel-normas/">Normas</a><a class="opt" href="https://shinrai.com.br/#premium">Premium</a></nav>
+</div></header>
+<main>
+<p class="kicker">Shinrai Pharma</p>
+<h1>Notícias</h1>
+<p class="act">O que mexeu com a indústria farmacêutica no Brasil e no mundo, e os atos da Anvisa e do Ministério da Saúde no Diário Oficial, com o que muda para a sua empresa.</p>
+<section id="radar">
+<p class="kicker">Radar Pharma · atualizado em 04/12/2026</p>
+<h2 style="font-size:clamp(1.5rem,3vw,2rem);margin:.2em 0 .6em">O que mexeu com a indústria farmacêutica</h2>
+<div class="top3"><a class="hero" href="2026-12-04-sanofi-insmed-41-bilhoes/"><img src="2026-12-04-sanofi-insmed-41-bilhoes/imagem.jpg" alt="US$ 41 BI: Sanofi paga prêmio de 46% e leva a Insmed e seu remédio de US$ 88 mil por ano" width="1080" height="1350"></a><a class="hero" href="2026-12-04-capsugel-lone-star/"><img src="2026-12-04-capsugel-lone-star/imagem.jpg" alt="INDEPENDENTE: Uma gigante das cápsulas farmacêuticas acaba de mudar de dono" width="1080" height="1350"></a><a class="hero" href="2026-12-04-palantir-fis-ia-ifa/"><img src="2026-12-04-palantir-fis-ia-ifa/imagem.jpg" alt="IA NA FÁBRICA: A Palantir, famosa pelos dados de governos, agora vai planejar a produção de IFA" width="1080" height="1350"></a></div>
+<aside class="ad sponsor"><small>Espaço para patrocinador</small><b>Sua marca para quem decide na indústria farmacêutica, todos os dias.</b><a href="https://wa.me/5511958822930?text=Ol%C3%A1%21+Quero+anunciar+no+Radar+Pharma+da+Shinrai." rel="noopener" target="_blank">Anuncie aqui</a></aside>
+<div class="tabs" role="tablist"><button class="on" data-f="">Todas</button><button data-f="fusao">Aquisição</button><button data-f="parceria">Parceria</button><button data-f="nova_empresa">Nova no mercado</button></div>
+<div id="radar-lista"></div>
+<button class="btn" id="mais" type="button">Ver mais notícias</button>
+</section>
+<script>
+(function(){var PAGE=24,shown=PAGE,f='';var cards=[].slice.call(document.querySelectorAll('#radar-lista li'));
+var bars=[].slice.call(document.querySelectorAll('#radar-lista .daybar'));var btn=document.getElementById('mais');
+function draw(){var n=0;cards.forEach(function(li){var ok=!f||li.dataset.cat===f;var vis=ok&&n<shown;if(ok)n++;li.style.display=vis?'':'none';});
+bars.forEach(function(b){var ul=b.nextElementSibling;var any=[].some.call(ul.children,function(li){return li.style.display!=='none'});b.style.display=any?'':'none';ul.style.display=any?'':'none';});
+btn.style.display=n>shown?'':'none';}
+document.querySelectorAll('.tabs button').forEach(function(b){b.onclick=function(){document.querySelectorAll('.tabs button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');f=b.dataset.f;shown=PAGE;draw();};});
+btn.onclick=function(){shown+=PAGE;draw();};draw();})();
+</script>
+<section class="secao" id="regulatorio">
+<p class="kicker">Diário Oficial</p>
+<h2 style="font-size:clamp(1.5rem,3vw,2rem);margin:.2em 0 .6em">Notícias regulatórias</h2>
+<p><a class="btn" href="painel-registros/">Mapa de registros de medicamentos</a><a class="btn alt" href="painel-normas/">Painel de regulamentação da Anvisa</a></p>
+<ul class="list">
+<li><a href="2026-12-03-portaria-1331/">Portaria n° 1.331, de 1º de dezembro de 2026</a><small>2026-12-03</small>Portaria n° 1.331, de 1º de dezembro de 2026. Institui o Grupo de Trabalho para Estruturação de Dados em Submissão de Registros e Mudanças Pós-registro de Medicamentos e Produtos Biológicos.</li>
+</ul>
+</section>
+</main>
+<footer><div class="fwrap"><span>© Shinrai Pharma Consulting · CNPJ 27.378.701/0001-15 · São Paulo</span><span><a href="https://shinrai.com.br/">shinrai.com.br</a> · <a href="https://shinrai.com.br/en/">English</a></span></div></footer>
+</body>
+</html>
