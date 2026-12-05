@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /teste/
+Disallow: /noticias/premium-teste/
+Disallow: /noticias/_staging/
+
+Sitemap: https://shinrai.com.br/sitemap.xml
+Sitemap: https://shinrai.com.br/noticias/sitemap.xml
