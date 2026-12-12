@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Sem conexão | Shinrai Pharma</title>
+<style>
+:root{--bg:#F5F8FA;--surface:#fff;--ink:#0E2233;--muted:#55687A;--navy:#092D47;--line:#DCE5EC}
+@media (prefers-color-scheme:dark){:root{--bg:#06141F;--surface:#0C2131;--ink:#E4EDF4;--muted:#93A9BB;--navy:#CFE1EF;--line:#1C3A50}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+main{width:min(440px,100%);background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:32px 26px;text-align:center}
+img{width:76px;height:76px;border-radius:18px}
+h1{font:700 1.45rem/1.2 Sora,system-ui,sans-serif;color:var(--navy);margin:16px 0 8px}
+p{color:var(--muted);margin:0 0 6px}
+.en{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:.92rem}
+button{margin-top:22px;border:0;border-radius:999px;padding:13px 22px;font:600 15px Sora,system-ui,sans-serif;color:#fff;background:linear-gradient(135deg,#1F8A8A,#2363A0);cursor:pointer}
+a{color:inherit}
+</style>
+</head>
+<body>
+<main>
+<img src="/app/icone-192.png" alt="Shinrai Pharma">
+<h1>Você está sem internet</h1>
+<p>As páginas que você já abriu continuam disponíveis no app. Quando a conexão voltar, toque em atualizar.</p>
+<p><a href="/">Início</a> · <a href="/noticias/">Notícias</a></p>
+<p class="en" lang="en">You are offline. Pages you have already opened are still available. Tap reload when you are back online.</p>
+<button type="button" onclick="location.reload()">Atualizar · Reload</button>
+</main>
+</body>
+</html>

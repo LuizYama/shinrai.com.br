@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "Shinrai Pharma",
+  "short_name": "Shinrai",
+  "description": "Notícias farmacêuticas, Diário Oficial e ANVISA toda semana, painéis regulatórios e área Premium.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "/?origem=app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#F5F8FA",
+  "theme_color": "#092D47",
+  "categories": ["business", "news", "medical", "productivity"],
+  "icons": [
+    {"src": "/app/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/app/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/app/icone-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "/app/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Notícias do dia", "short_name": "Notícias", "url": "/noticias/?origem=app", "icons": [{"src": "/app/icone-96.png", "sizes": "96x96", "type": "image/png"}]},
+    {"name": "Painéis regulatórios", "short_name": "Painéis", "url": "/?origem=app#paineis", "icons": [{"src": "/app/icone-96.png", "sizes": "96x96", "type": "image/png"}]},
+    {"name": "Minha conta Premium", "short_name": "Premium", "url": "/conta/?origem=app", "icons": [{"src": "/app/icone-96.png", "sizes": "96x96", "type": "image/png"}]}
+  ]
+}
