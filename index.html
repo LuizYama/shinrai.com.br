@@ -331,6 +331,8 @@ html.anim .card:hover,html.anim .plan:hover{transform:translateY(-3px);box-shado
 <!--shinrai-app--><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0C2131" media="(prefers-color-scheme: dark)"><link rel="apple-touch-icon" href="/app/icone-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Shinrai"><meta name="apple-mobile-web-app-status-bar-style" content="default"><script src="/app/app.js" defer></script>
 </head>
 <body>
+<!--lema--><style>.sh-lema{background:#06141F;color:#DCE7F0;border-bottom:1px solid rgba(201,163,107,.35);font:500 13px/1.35 'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;text-align:center;padding:7px 16px;position:relative;z-index:60}.sh-lema a{color:inherit;text-decoration:none;display:inline-flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 8px}.sh-lema .k{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;color:#C9A36B;font-size:16px;font-weight:700;letter-spacing:.06em}.sh-lema .r{color:#9FB3C4;font-size:12px}.sh-lema b{color:#fff;letter-spacing:.08em}.sh-lema em{font-style:normal;color:#C9A36B;font-weight:700;letter-spacing:.08em}.sh-lema .x{color:#9FB3C4;text-decoration:underline;text-underline-offset:2px}@media(max-width:560px){.sh-lema{font-size:12px;padding:6px 12px}.sh-lema .x{display:none}}@media print{.sh-lema{display:none}}</style><div class="sh-lema" role="note" aria-label="Shinrai, 信頼 em japonês, significa confiança"><a href="https://shinrai.com.br/#porque"><span class="k" lang="ja">信頼</span><span class="r" lang="ja">しんらい</span><span><b>SHINRAI</b> é japonês e significa <em>CONFIANÇA</em></span><span class="x">Saiba por quê</span></a></div><!--/lema-->
+
 
 
 <style>.inaug{background:linear-gradient(90deg,#092D47,#2363A0 55%,#51BB8A);color:#fff}.inaug .wrap{display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap;padding-block:10px;text-align:center;font-size:.92rem}.inaug b{font-family:var(--display);letter-spacing:.02em}.inaug s{opacity:.75}.inaug .tagi{background:#f2c14e;color:#092D47;font-weight:700;font-size:.72rem;letter-spacing:.08em;padding:3px 8px;border-radius:99px}.inaug a.go{background:#fff;color:#092D47;font-weight:700;padding:6px 14px;border-radius:99px;text-decoration:none;white-space:nowrap}.inaug a.go:hover{background:#f2c14e}</style><div class="inaug" role="region" aria-label="Inauguração Shinrai Premium"><div class="wrap"><span class="tagi">INAUGURAÇÃO</span><span class="long"><b>Shinrai Premium</b> por <s>R$ 29,90</s> <b>R$ 19,90/mês</b> para os primeiros assinantes, preço garantido enquanto você for assinante.</span><span class="short"><b>Premium</b> <s>R$ 29,90</s> <b>R$ 19,90/mês</b> na inauguração</span><!--promo--><span class="cd" data-fim="2026-12-24T23:59:59-03:00" hidden role="timer" aria-label="Tempo até o fim da promoção"><span class="cdl">Termina em </span><b data-u="d">14</b>d <b data-u="h">00</b>h <b data-u="m">00</b>m <b data-u="s">00</b>s</span><!--/promo--><a class="go" href="/premium/"><span class="long">Quero o preço de inauguração</span><span class="short">Assinar</span></a></div></div>
@@ -345,7 +347,6 @@ html.anim .card:hover,html.anim .plan:hover{transform:translateY(-3px);box-shado
       <a href="#servicos" data-v="servicos">Serviços</a>
       <a href="#noticias" data-v="noticias">Notícias</a>
       <a href="#regulatorios" data-v="regulatorios">Regulatórios <span class="star">PREMIUM</span></a>
-      <a href="#paineis" data-v="paineis">Painéis</a>
       <a href="#manual" data-v="manual">Manual</a>
     </nav>
     <div class="actions">
@@ -551,6 +552,38 @@ html.anim .card:hover,html.anim .plan:hover{transform:translateY(-3px);box-shado
 <section class="view" id="v-regulatorios">
   <div class="band">
     <div class="wrap">
+      <style>.pnls{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 22px}.pnl{position:relative;display:flex;flex-direction:column;gap:10px;align-items:flex-start;padding:18px 18px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);text-decoration:none;color:inherit;transition:transform .15s,border-color .15s,box-shadow .15s}.pnl:hover{transform:translateY(-2px);border-color:var(--blue);box-shadow:0 8px 22px rgba(9,45,71,.10)}.pnl svg{width:26px;height:26px;color:var(--blue)}.pnl b{display:block;color:var(--navy);font-size:1rem}.pnl small{display:block;color:var(--muted);font-size:.84rem;line-height:1.35;margin-top:2px}.pnl .pl{position:absolute;top:14px;right:14px;font-style:normal;font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--lock);border:1px solid var(--lock);border-radius:99px;padding:1px 7px}@media(max-width:900px){.pnls{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.pnls{gap:10px}.pnl{padding:14px}.pnl small{display:none}}.reg-split{border:0;border-top:1px solid var(--line);margin:44px 0 30px}</style>
+      <div class="sec-head" id="paineis"><span class="eyebrow">Regulatórios · Painéis</span><h2>Registros de medicamentos e normas, em números</h2><p class="lead">O resumo é aberto a todos. Filtros por empresa, princípio ativo e período, e a exportação dos dados, ficam no Premium.</p></div>
+      <div class="pnls"><a class="pnl" href="https://shinrai.com.br/noticias/painel-registros/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg><span><b>Painel de registros</b><small>Medicamentos registrados, por empresa e categoria</small></span><em class="pl">Premium</em></a><a class="pnl" href="https://shinrai.com.br/noticias/painel-normas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l3 3v15H6zM9 9h6M9 13h6M9 17h4"/></svg><span><b>Painel de normas</b><small>RDCs e INs vigentes, por tema</small></span><em class="pl">Premium</em></a><a class="pnl" href="https://shinrai.com.br/noticias/painel-fila-analise/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/></svg><span><b>Fila de análise</b><small>Processos na fila da ANVISA, por subfila</small></span><em class="pl">Premium</em></a><a class="pnl" href="https://shinrai.com.br/noticias/painel-lista-analise/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h2M5 12h2M5 18h2M10 6h9M10 12h9M10 18h9"/></svg><span><b>Lista de análise</b><small>O que entrou e saiu da lista toda semana</small></span><em class="pl">Premium</em></a></div>
+      <div class="kpis">
+        <div class="kpi"><b>230.007</b><span>registros na base histórica ANVISA</span></div>
+        <div class="kpi"><b>85.654</b><span>registros ativos hoje</span></div>
+        <div class="kpi"><b>3.578</b><span>normas no acervo</span></div>
+        <div class="kpi"><b>649</b><span>normas vigentes</span></div>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <h3>Registros por categoria</h3>
+          <p class="ref">Fonte: base de dados abertos ANVISA</p>
+          <div class="bars" id="bars"></div>
+        </div>
+        <div class="card">
+          <h3>Última semana no DOU (08–14/12/2026)</h3>
+          <p class="ref">Fonte: Diário Oficial da União, Seção 1 · <a href="https://shinrai.com.br/noticias/dou/2026-12-14/">painel da semana</a></p>
+          <div class="tbl"><table>
+            <thead><tr><th>Tipo</th><th style="text-align:right">Qtd.</th></tr></thead>
+            <tbody>
+              <tr><td>Registro novo</td><td style="text-align:right">3</td></tr>
+              <tr><td>Registro indeferido</td><td style="text-align:right">4</td></tr>
+              <tr><td>Cancelamento de registro</td><td style="text-align:right">18</td></tr>
+              <tr><td>Cancelamento de apresentação</td><td style="text-align:right">0</td></tr>
+              <tr><td>Deferimentos ANVISA (todas as áreas)</td><td style="text-align:right">854</td></tr>
+              <tr><td>Indeferimentos ANVISA (todas as áreas)</td><td style="text-align:right">114</td></tr>
+              <tr><td>Normas e consultas públicas</td><td style="text-align:right">4</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      <hr class="reg-split">
       <div class="sec-head"><span class="eyebrow">Regulatórios · Premium</span><h2>Análises regulatórias da Shinrai</h2><p class="lead">O que a ANVISA está fazendo, explicado por quem trabalha com isso. Você lê o início de cada análise; o texto completo é para membros Premium.</p></div>
       <article class="article">
         <div class="ah">
@@ -580,50 +613,6 @@ html.anim .card:hover,html.anim .plan:hover{transform:translateY(-3px);box-shado
       </article>
       <h3 style="margin:40px 0 14px">Outras análises</h3>
       <div class="items reg-list" id="regList"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PAINÉIS ============ -->
-<section class="view" id="v-paineis">
-  <div class="band">
-    <div class="wrap">
-      <div class="sec-head"><span class="eyebrow">Painéis</span><h2>Registros de medicamentos e normas, em números</h2><p class="lead">O resumo é aberto a todos. Filtros por empresa, princípio ativo e período, e a exportação dos dados, ficam no Premium.</p></div>
-      <div class="kpis">
-        <div class="kpi"><b>230.007</b><span>registros na base histórica ANVISA</span></div>
-        <div class="kpi"><b>85.654</b><span>registros ativos hoje</span></div>
-        <div class="kpi"><b>3.578</b><span>normas no acervo</span></div>
-        <div class="kpi"><b>649</b><span>normas vigentes</span></div>
-      </div>
-      <div class="grid g2">
-        <div class="card">
-          <h3>Registros por categoria</h3>
-          <p class="ref">Fonte: base de dados abertos ANVISA</p>
-          <div class="bars" id="bars"></div>
-        </div>
-        <div class="card">
-          <h3>Última semana no DOU (08–14/12/2026)</h3>
-          <p class="ref">Fonte: Diário Oficial da União, Seção 1 · <a href="https://shinrai.com.br/noticias/dou/2026-12-14/">painel da semana</a></p>
-          <div class="tbl"><table>
-            <thead><tr><th>Tipo</th><th style="text-align:right">Qtd.</th></tr></thead>
-            <tbody>
-              <tr><td>Registro novo</td><td style="text-align:right">3</td></tr>
-              <tr><td>Registro indeferido</td><td style="text-align:right">4</td></tr>
-              <tr><td>Cancelamento de registro</td><td style="text-align:right">18</td></tr>
-              <tr><td>Cancelamento de apresentação</td><td style="text-align:right">0</td></tr>
-              <tr><td>Deferimentos ANVISA (todas as áreas)</td><td style="text-align:right">854</td></tr>
-              <tr><td>Indeferimentos ANVISA (todas as áreas)</td><td style="text-align:right">114</td></tr>
-              <tr><td>Normas e consultas públicas</td><td style="text-align:right">4</td></tr>
-            </tbody>
-          </table></div>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px">
-            <a class="btn ghost" href="https://shinrai.com.br/noticias/painel-registros/" target="_blank" rel="noopener">Painel de registros</a>
-            <a class="btn ghost" href="https://shinrai.com.br/noticias/painel-normas/" target="_blank" rel="noopener">Painel de normas</a>
-            <a class="btn ghost" href="https://shinrai.com.br/noticias/painel-fila-analise/" target="_blank" rel="noopener">Fila de análise</a>
-            <a class="btn ghost" href="https://shinrai.com.br/noticias/painel-lista-analise/" target="_blank" rel="noopener">Lista de análise</a>
-          </div>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -1055,7 +1044,7 @@ document.getElementById('purposes').addEventListener('click',e=>{const b=e.targe
 document.getElementById('cform').addEventListener('submit',e=>{e.preventDefault();const g=id=>document.getElementById(id).value.trim();const body=`Nome: ${g('c-nome')}\nEmpresa: ${g('c-emp')}\nE-mail: ${g('c-mail')}\n\n${g('c-msg')}`;location.href='mailto:luiz.raminelli@shinrai.com.br?subject='+encodeURIComponent('Contato pelo site: '+g('c-nome'))+'&body='+encodeURIComponent(body);document.getElementById('cok').hidden=false});
 const nav=document.getElementById('nav'),mb=document.getElementById('menuBtn');
 mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
-const VIEWS=['inicio','servicos','noticias','regulatorios','paineis','manual','premium'].concat(document.getElementById('v-conta')?['conta']:[]);
+const VIEWS=['inicio','servicos','noticias','regulatorios','manual','premium'].concat(document.getElementById('v-conta')?['conta']:[]);
 function route(){let h=location.hash.slice(1)||'inicio';if(/access_token=|error_description=/.test(h)||/[?&]entrar=1/.test(location.search))h=VIEWS.includes('conta')?'conta':'inicio';let target=null;
   if(!VIEWS.includes(h)){const el=document.getElementById(h);if(el){target=el;const v=el.closest('.view');h=v?v.id.slice(2):'inicio'}else h='inicio'}
   VIEWS.forEach(v=>document.getElementById('v-'+v).classList.toggle('on',v===h));
