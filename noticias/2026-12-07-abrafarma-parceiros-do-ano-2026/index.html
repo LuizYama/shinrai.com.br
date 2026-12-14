@@ -29,7 +29,7 @@ a{color:var(--blue)}
 .top nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
 .top nav a{color:#0E2233;text-decoration:none;font-size:.9rem;font-weight:500;padding:7px 11px;border-radius:8px}
 .top nav a:hover{background:var(--tint)}.top nav a.on{color:var(--blue);background:var(--tint)}
-@media (max-width:760px){.top nav a.opt{display:none}.brand span{display:none}}
+@media (max-width:430px){.top nav{gap:0;flex-wrap:nowrap}.top nav a[href]{padding:6px 4px;font-size:.76rem}}@media (max-width:760px){.top nav a.opt{display:none}.brand span{display:none}}
 main,.fwrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 main{padding-top:36px;padding-bottom:24px}
 main.article{max-width:760px}
@@ -71,7 +71,7 @@ footer a{color:var(--grey);text-decoration:none}footer a:hover{color:var(--blue)
 <body>
 <header class="top"><div class="hwrap">
 <a class="brand" href="https://shinrai.com.br/"><img src="https://shinrai.com.br/noticias/assets/shield.png" alt="" width="54" height="56"><span>Shinrai Pharma</span></a>
-<nav aria-label="Principal"><a class="opt" href="https://shinrai.com.br/#inicio">Início</a><a href="https://shinrai.com.br/noticias/">Notícias</a><a href="https://shinrai.com.br/noticias/painel-registros/">Registros</a><a href="https://shinrai.com.br/noticias/painel-normas/">Normas</a><a class="opt" href="https://shinrai.com.br/#premium">Premium</a></nav>
+<nav aria-label="Principal"><a class="opt" href="https://shinrai.com.br/#inicio">Início</a><a href="https://shinrai.com.br/noticias/">Notícias</a><a href="https://shinrai.com.br/noticias/painel-registros/">Registros</a><a href="https://shinrai.com.br/noticias/painel-normas/">Normas</a><a href="https://shinrai.com.br/noticias/painel-licitacoes-medicamentos/">Licitações</a><a class="opt" href="https://shinrai.com.br/#premium">Premium</a></nav>
 </div></header>
 <main class="article">
 <div style="--c:#C77700">
