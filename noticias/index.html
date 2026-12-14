@@ -29,7 +29,7 @@ a{color:var(--blue)}
 .top nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
 .top nav a{color:#0E2233;text-decoration:none;font-size:.9rem;font-weight:500;padding:7px 11px;border-radius:8px}
 .top nav a:hover{background:var(--tint)}.top nav a.on{color:var(--blue);background:var(--tint)}
-@media (max-width:760px){.top nav a.opt{display:none}.brand span{display:none}}
+@media (max-width:430px){.top nav{gap:0;flex-wrap:nowrap}.top nav a[href]{padding:6px 4px;font-size:.76rem}}@media (max-width:760px){.top nav a.opt{display:none}.brand span{display:none}}
 main,.fwrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 main{padding-top:36px;padding-bottom:24px}
 main.article{max-width:760px}
@@ -84,7 +84,7 @@ footer a{color:var(--grey);text-decoration:none}footer a:hover{color:var(--blue)
 
 <header class="top"><div class="hwrap">
 <a class="brand" href="https://shinrai.com.br/"><img src="https://shinrai.com.br/noticias/assets/shield.png" alt="" width="54" height="56"><span>Shinrai Pharma</span></a>
-<nav aria-label="Principal"><a class="opt" href="https://shinrai.com.br/#inicio">Início</a><a href="https://shinrai.com.br/noticias/">Notícias</a><a href="https://shinrai.com.br/noticias/painel-registros/">Registros</a><a href="https://shinrai.com.br/noticias/painel-normas/">Normas</a><a class="opt" href="https://shinrai.com.br/#premium">Premium</a></nav>
+<nav aria-label="Principal"><a class="opt" href="https://shinrai.com.br/#inicio">Início</a><a href="https://shinrai.com.br/noticias/">Notícias</a><a href="https://shinrai.com.br/noticias/painel-registros/">Registros</a><a href="https://shinrai.com.br/noticias/painel-normas/">Normas</a><a href="https://shinrai.com.br/noticias/painel-licitacoes-medicamentos/">Licitações</a><a class="opt" href="https://shinrai.com.br/#premium">Premium</a></nav>
 </div></header>
 <main>
 <p class="kicker">Shinrai Pharma</p>
@@ -111,7 +111,7 @@ btn.onclick=function(){shown+=PAGE;draw();};draw();})();
 <section class="secao" id="regulatorio">
 <p class="kicker">Diário Oficial</p>
 <h2 style="font-size:clamp(1.5rem,3vw,2rem);margin:.2em 0 .6em">Notícias regulatórias</h2>
-<p><a class="btn" href="painel-registros/">Mapa de registros de medicamentos</a><a class="btn alt" href="painel-normas/">Painel de regulamentação da Anvisa</a></p>
+<p><a class="btn" href="painel-registros/">Mapa de registros de medicamentos</a><a class="btn alt" href="painel-normas/">Painel de regulamentação da Anvisa</a><a class="btn alt" href="painel-licitacoes-medicamentos/">Licitações de medicamentos</a></p>
 <ul class="list">
 <li><a href="2026-12-03-portaria-1331/">Portaria n° 1.331, de 1º de dezembro de 2026</a><small>2026-12-03</small>Portaria n° 1.331, de 1º de dezembro de 2026. Institui o Grupo de Trabalho para Estruturação de Dados em Submissão de Registros e Mudanças Pós-registro de Medicamentos e Produtos Biológicos.</li>
 </ul>
