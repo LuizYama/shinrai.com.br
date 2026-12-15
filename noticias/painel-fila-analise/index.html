@@ -32,7 +32,7 @@ a{color:var(--blue)}
 .top nav a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:500;padding:7px 11px;border-radius:8px}
 .top nav a:hover{background:var(--tint)}.top nav a.on{color:var(--blue);background:var(--tint)}
 .top nav a.lang{font-family:var(--mono);font-size:.78rem;border:1px solid var(--line);margin-left:6px}
-@media (max-width:430px){.top nav{gap:0;flex-wrap:nowrap}.top nav a[href]{padding:6px 4px;font-size:.76rem}}@media (max-width:760px){.top nav a.opt{display:none}.brand span{display:none}.top nav{flex-wrap:nowrap}.top nav a{padding:6px 8px;font-size:.85rem}}
+@media (max-width:430px){.top nav{gap:0;flex-wrap:nowrap}.top nav a[href]{padding:6px 5px;font-size:.8rem}}@media (max-width:760px){.top nav a.opt{display:none}.brand span{display:none}.top nav{flex-wrap:nowrap}.top nav a{padding:6px 8px;font-size:.85rem}}
 main,.fwrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 main{padding-top:36px;padding-bottom:24px}
 .kicker{font-family:var(--mono);color:var(--green);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin:0}
@@ -62,7 +62,15 @@ th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);verti
 td small{color:var(--muted)}
 table.per{table-layout:fixed;min-width:620px}
 table.per th,table.per td{text-align:center}table.per th:first-child,table.per td:first-child{text-align:left}
-table.per th{vertical-align:bottom;line-height:1.25}table.per td.t,table.per th.t{font-weight:700;color:var(--navy)}
+table.per th{vertical-align:bottom;line-height:1.25;hyphens:auto;overflow-wrap:anywhere}table.per td.t,table.per th.t{font-weight:700;color:var(--navy)}
+h3.pert{font-size:.95rem;margin:1.2em 0 .3em}p.since{color:var(--muted);font-size:.85rem;margin:.2em 0 .6em}
+@media (max-width:700px){table.per{min-width:0;table-layout:auto}table.per colgroup,table.per thead{display:none}
+table.per,table.per tbody,table.per tr,table.per td{display:block;width:100%}
+table.per tr{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 10px;background:var(--bg)}
+table.per td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 0;text-align:right}
+table.per td::before{content:attr(data-l);color:var(--muted);text-align:left}
+table.per td.p{display:block;text-align:left;font-weight:700;color:var(--navy);border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:4px}
+table.per td.t{border-top:1px solid var(--line);padding-top:6px;margin-top:2px}}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.tabs a{font-size:.85rem;padding:4px 10px;border-radius:999px;
 background:var(--tint);color:var(--blue);text-decoration:none;font-weight:600}
 .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin:.2em 0 .6em}
@@ -90,8 +98,8 @@ svg text{font-family:var(--body)}svg text.ax{fill:var(--muted)}svg text.lb{fill:
 <nav aria-label="Menu"><a class="opt" href="https://shinrai.com.br/">Início</a><a href="https://shinrai.com.br/noticias/">Notícias</a><a href="https://shinrai.com.br/noticias/painel-registros/">Registros</a><a href="https://shinrai.com.br/noticias/painel-normas/">Normas</a><a href="https://shinrai.com.br/noticias/painel-licitacoes-medicamentos/">Licitações</a><a class="opt" href="https://shinrai.com.br/#premium">Premium</a><a class="lang" href="https://shinrai.com.br/noticias/en/painel-fila-analise/" hreflang="en">EN</a></nav>
 </div></header>
 <main>
-<h1>Fila de análise da ANVISA: registro de medicamentos</h1><p class="sub">Medicamento › Registro › Clones, Genéricos e Similares, Inovadores e Novos. Coleta de 04/12/2026 em consultas.anvisa.gov.br, atualizada toda sexta-feira.</p>
-<div class="kpis"><div class="kpi"><b>491</b><span>Pedidos na fila</span></div><div class="kpi"><b>91</b><span>Empresas</span></div><div class="kpi"><b>02/04/2012</b><span>Entrada mais antiga</span></div><div class="kpi"><b>0</b><span>Já com RE publicada</span></div><div class="kpi"><b>176</b><span>Subfila Clones</span></div><div class="kpi"><b>243</b><span>Subfila Genéricos e Similares</span></div><div class="kpi"><b>43</b><span>Subfila Inovadores</span></div><div class="kpi"><b>29</b><span>Subfila Novos</span></div></div>
+<h1>Fila de análise da ANVISA: registro de medicamentos</h1><p class="sub">Medicamento › Registro › Clones, Genéricos e Similares, Inovadores e Novos. Coleta de 14/12/2026 em consultas.anvisa.gov.br, atualizada toda sexta-feira.</p>
+<div class="kpis"><div class="kpi"><b>524</b><span>Pedidos na fila</span></div><div class="kpi"><b>94</b><span>Empresas</span></div><div class="kpi"><b>02/04/2012</b><span>Entrada mais antiga</span></div><div class="kpi"><b>0</b><span>Já com RE publicada</span></div><div class="kpi"><b>198</b><span>Subfila Clones</span></div><div class="kpi"><b>251</b><span>Subfila Genéricos e Similares</span></div><div class="kpi"><b>47</b><span>Subfila Inovadores</span></div><div class="kpi"><b>28</b><span>Subfila Novos</span></div></div>
 <section class="gate" id="pp-gate">
 <p class="kicker">Exclusivo Premium</p><h2>O painel completo é para assinantes</h2>
 <p id="pp-msg">Os números acima são abertos. Assinantes Premium veem também:</p><ul><li>ranking completo das empresas, por subfila e situação</li><li>há quanto tempo cada pedido está na fila</li><li>tipos de pedido e situação atual</li><li>velocidade de análise da ANVISA semana a semana</li><li>a fila completa na ordem de análise, com processo, expediente, empresa e RE</li></ul>
