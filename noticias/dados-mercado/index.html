@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dados do mercado farmacêutico brasileiro | Shinrai Pharma</title>
+<meta name="description" content="Registros e fila da ANVISA, CBPF, CADIFA e compras públicas por segmento: oncológicos, biossimilares, genéricos, injetáveis e OTC.">
+<link rel="canonical" href="https://shinrai.com.br/noticias/dados-mercado/">
+<link rel="alternate" hreflang="pt-BR" href="https://shinrai.com.br/noticias/dados-mercado/"><link rel="alternate" hreflang="en" href="https://shinrai.com.br/noticias/en/dados-mercado/">
+<meta property="og:type" content="website"><meta property="og:title" content="Dados do mercado farmacêutico brasileiro">
+<meta property="og:description" content="Registros e fila da ANVISA, CBPF, CADIFA e compras públicas por segmento: oncológicos, biossimilares, genéricos, injetáveis e OTC."><meta property="og:url" content="https://shinrai.com.br/noticias/dados-mercado/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="icon" type="image/png" href="https://shinrai.com.br/noticias/assets/shield.png">
+<style>
+:root{--navy:#092D47;--blue:#2363A0;--green:#51BB8A;--bg:#F5F8FA;--surface:#FFFFFF;--ink:#0E2233;--muted:#55687A;--line:#DCE5EC;
+--tint:#EAF2F8;--red:#9A3B3B;--redtint:#F3E8E8;--greentint:#E5F4EC;color-scheme:light;
+--display:'Sora',"Segoe UI",system-ui,sans-serif;--body:'IBM Plex Sans',"Segoe UI",system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#06141F;--surface:#0C2131;--ink:#E4EDF4;--muted:#93A9BB;--line:#1C3A50;--tint:#112E44;--blue:#6FA8DE;--green:#62C997;--navy:#CFE1EF;--red:#E08C8C;--redtint:#3A1E22;--greentint:#103327;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#06141F;--surface:#0C2131;--ink:#E4EDF4;--muted:#93A9BB;--line:#1C3A50;--tint:#112E44;--blue:#6FA8DE;--green:#62C997;--navy:#CFE1EF;--red:#E08C8C;--redtint:#3A1E22;--greentint:#103327;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:var(--display);color:var(--navy);letter-spacing:-.01em;text-wrap:balance}
+a{color:var(--blue)}
+[hidden]{display:none!important}
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hwrap{max-width:1120px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px));height:68px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-family:var(--display);font-weight:700}
+.brand img{height:36px;width:auto}.brand small{display:block;font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;color:var(--muted);font-weight:400}
+.top nav{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap;align-items:center}
+.top nav a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:500;padding:7px 11px;border-radius:8px}
+.top nav a:hover{background:var(--tint)}.top nav a.on{color:var(--blue);background:var(--tint)}
+.top nav a.lang{font-family:var(--mono);font-size:.78rem;border:1px solid var(--line);margin-left:6px}
+@media (max-width:430px){.top nav{gap:0;flex-wrap:nowrap}.top nav a[href]{padding:6px 5px;font-size:.8rem}}@media (max-width:760px){.top nav a.opt{display:none}.brand span{display:none}.top nav{flex-wrap:nowrap}.top nav a{padding:6px 8px;font-size:.85rem}}
+.pns{border-bottom:1px solid var(--line);background:var(--surface)}
+.pns div{max-width:1120px;margin:0 auto;padding:0 16px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.pns div::-webkit-scrollbar{display:none}
+.pns a{flex:none;color:var(--muted);text-decoration:none;font-size:.88rem;font-weight:500;padding:12px 10px 10px;border-bottom:2px solid transparent}
+.pns a:hover{color:var(--blue)}.pns a.on{color:var(--navy);font-weight:600;border-bottom-color:var(--green)}
+main,.fwrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{padding-top:36px;padding-bottom:24px}
+.kicker{font-family:var(--mono);color:var(--green);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin:0}
+h1{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.2;margin:.3em 0 .4em}
+.act{color:var(--muted);margin:0 0 1.5em}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:.7em 1.2em;border-radius:8px;text-decoration:none;font-weight:600;margin:.5em .5em .5em 0;border:1px solid var(--blue)}
+.btn.ghost{background:transparent;color:var(--blue)}
+.note{font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);margin-top:2em;padding-top:1em}
+ul.list{list-style:none;padding:0;display:flex;flex-direction:column;gap:12px}
+ul.list li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:1em 1.2em}
+ul.list a{color:var(--navy);font-weight:600;text-decoration:none;font-family:var(--display)}ul.list a:hover{color:var(--blue)}
+ul.list small{color:var(--muted);display:block}
+footer{background:var(--surface);border-top:1px solid var(--line);margin-top:2.5em;color:var(--muted);font-size:.85rem}
+.fwrap{padding-top:22px;padding-bottom:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--blue)}
+
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:1em 0 2em}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi b{display:block;font-family:var(--display);color:var(--navy);font-size:clamp(1.15rem,5.4vw,1.7rem);white-space:nowrap;line-height:1.15;font-variant-numeric:tabular-nums}.kpi span{color:var(--muted);font-size:.85rem}
+section.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:0 0 18px}
+section.box h2{font-size:1.15rem;margin:0 0 .2em}section.box p.sub{color:var(--muted);font-size:.85rem;margin:0 0 1em}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.tbl{width:100%;overflow-x:auto}.tbl.scroll{max-height:620px;overflow-y:auto;border:1px solid var(--line);border-radius:8px}
+.tbl.scroll thead th{position:sticky;top:0;background:var(--surface);z-index:1}
+table{border-collapse:collapse;width:100%;font-size:.88rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600}
+td small{color:var(--muted)}
+table.per{table-layout:fixed;min-width:620px}
+table.per th,table.per td{text-align:center}table.per th:first-child,table.per td:first-child{text-align:left}
+table.per th{vertical-align:bottom;line-height:1.25;hyphens:auto;overflow-wrap:anywhere}table.per td.t,table.per th.t{font-weight:700;color:var(--navy)}
+h3.pert{font-size:.95rem;margin:1.2em 0 .3em}p.since{color:var(--muted);font-size:.85rem;margin:.2em 0 .6em}
+@media (max-width:480px){.kpis{grid-template-columns:1fr 1fr}.kpi{padding:12px}}
+@media (max-width:700px){table.per{min-width:0;table-layout:auto}table.per colgroup,table.per thead{display:none}
+table.per,table.per tbody,table.per tr,table.per td{display:block;width:100%}
+table.per tr{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 10px;background:var(--bg)}
+table.per td{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 0;text-align:right}
+table.per td::before{content:attr(data-l);color:var(--muted);text-align:left}
+table.per td.p{display:block;text-align:left;font-weight:700;color:var(--navy);border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:4px}
+table.per td.t{border-top:1px solid var(--line);padding-top:6px;margin-top:2px}}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.tabs a{font-size:.85rem;padding:4px 10px;border-radius:999px;
+background:var(--tint);color:var(--blue);text-decoration:none;font-weight:600}
+.hb{display:grid;gap:7px;font-size:.86rem;max-width:760px}.hb>div{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:10px;align-items:center}
+.hb .n{color:var(--ink);text-align:right;line-height:1.25;overflow-wrap:anywhere}.hb .b{display:flex;align-items:center;gap:8px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hb i{display:block;height:15px;min-width:2px;border-radius:3px}
+.cc{overflow-x:auto;direction:rtl}.cc svg{direction:ltr;display:block}
+@media (max-width:700px){.cc svg{min-width:680px}.hb>div{grid-template-columns:minmax(0,1fr);gap:2px}.hb .n{text-align:left}}
+.per-off{display:none}.tabs a.on{background:var(--blue);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin:.2em 0 .6em}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+svg text{font-family:var(--body)}svg text.ax{fill:var(--muted)}svg text.lb{fill:var(--ink)}svg line.gr{stroke:var(--line)}
+.tag{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:999px;background:var(--tint);color:var(--blue);white-space:nowrap}
+.tag.rev{background:var(--redtint);color:var(--red)}.tag.alt{background:var(--greentint);color:var(--green)}
+.flt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+.flt input,.flt select{font:inherit;font-size:.88rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+.flt input[type=search]{flex:1 1 100%;min-width:0}.flt select{flex:1 1 180px;width:180px;max-width:260px;text-overflow:ellipsis}.flt .dt{font-size:.85rem;color:var(--muted)}.flt .dt input{flex:none}
+.flt .cnt{font-size:.8rem;color:var(--muted);font-family:var(--mono);margin-left:auto}
+.empty{color:var(--muted);font-size:.88rem;padding:10px 2px}
+</style>
+<!--shinrai-app--><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0C2131" media="(prefers-color-scheme: dark)"><link rel="apple-touch-icon" href="/app/icone-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Shinrai"><meta name="apple-mobile-web-app-status-bar-style" content="default"><script src="/app/app.js" defer></script>
+</head>
+<body>
+<!--lema--><style>.sh-lema{background:#06141F;color:#DCE7F0;border-bottom:1px solid rgba(201,163,107,.35);font:500 13px/1.35 'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;text-align:center;padding:7px 16px;position:relative;z-index:60}.sh-lema a{color:inherit;text-decoration:none;display:inline-flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 8px}.sh-lema .k{font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif;color:#C9A36B;font-size:16px;font-weight:700;letter-spacing:.06em}.sh-lema .r{color:#9FB3C4;font-size:12px}.sh-lema b{color:#fff;letter-spacing:.08em}.sh-lema em{font-style:normal;color:#C9A36B;font-weight:700;letter-spacing:.08em}.sh-lema .x{color:#9FB3C4;text-decoration:underline;text-underline-offset:2px}@media(max-width:560px){.sh-lema{font-size:12px;padding:6px 12px}.sh-lema .x{display:none}}@media print{.sh-lema{display:none}}</style><div class="sh-lema" role="note" aria-label="Shinrai, 信頼 em japonês, significa confiança"><a href="https://shinrai.com.br/#porque"><span class="k" lang="ja">信頼</span><span class="r" lang="ja">しんらい</span><span><b>SHINRAI</b> é japonês e significa <em>CONFIANÇA</em></span><span class="x">Saiba por quê</span></a></div><!--/lema-->
+
+<header class="top"><div class="hwrap">
+<a class="brand" href="https://shinrai.com.br/"><img src="https://shinrai.com.br/noticias/assets/shield.png" alt="" width="54" height="56"><span>Shinrai Pharma<small>信頼 · REGULATORY CONSULTING</small></span></a>
+<nav aria-label="Menu"><a class="opt" href="https://shinrai.com.br/">Início</a><a href="https://shinrai.com.br/noticias/">Notícias</a><a href="https://shinrai.com.br/noticias/dados-mercado/" class=on>Dados do mercado</a><a class="opt" href="https://shinrai.com.br/premium/">Premium</a><a class="lang" href="https://shinrai.com.br/noticias/en/dados-mercado/" hreflang="en">EN</a></nav>
+</div></header>
+<nav class="pns" aria-label="Painéis"><div><a href="https://shinrai.com.br/noticias/dados-mercado/" class=on aria-current=page>Visão geral</a><a href="https://shinrai.com.br/noticias/painel-registros/">Registros</a><a href="https://shinrai.com.br/noticias/painel-fila-analise/">Fila da ANVISA</a><a href="https://shinrai.com.br/noticias/painel-lista-analise/">CBPF e CADIFA</a><a href="https://shinrai.com.br/noticias/painel-licitacoes-medicamentos/">Compras públicas</a><a href="https://shinrai.com.br/noticias/painel-normas/">Normas</a></div></nav>
+<main>
+<style>
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:14px;margin:0 0 44px}
+.q{display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.q:hover{border-color:var(--blue);transform:translateY(-2px)}.q h3{margin:0;font-size:1.08rem;line-height:1.3}.q p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.5}
+.q .v{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:.88rem;color:var(--muted)}.q .v b{font-family:var(--display);font-size:1.25rem;color:var(--navy)}.q .v em{font-style:normal;color:var(--blue);font-weight:600;white-space:nowrap}
+.sgn{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0}.sgn a{padding:9px 15px;border-radius:999px;background:var(--tint);color:var(--blue);text-decoration:none;font-weight:600;font-size:.92rem}
+.sg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:14px 36px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px;margin:0 0 16px;scroll-margin-top:90px}
+.sg h3{margin:0;font-size:1.3rem;line-height:1.25}.sg .d{margin:8px 0 0;color:var(--muted)}.sg ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.sg li{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:14px;align-items:baseline;padding-bottom:12px;border-bottom:1px solid var(--line)}.sg li:last-child{border:0;padding:0}
+.sg li b{font-family:var(--display);font-size:1.4rem;color:var(--navy);line-height:1.1;white-space:nowrap}.sg li span{font-size:.95rem;line-height:1.45}
+.sg .btn{align-self:start;justify-self:start;margin:0;font-size:.92rem}.sg .e{display:flex;flex-direction:column;gap:18px}
+h2.sec{font-size:1.45rem;margin:0 0 .25em}h2.sec+p{color:var(--muted);margin:0 0 18px;max-width:70ch}
+.cta{background:#092D47;color:#DCE7F0;border-radius:14px;padding:28px;margin:34px 0 0}.cta h2{color:#fff;margin:0 0 .3em;font-size:1.35rem}.cta p{margin:0 0 1em;max-width:62ch}
+.cta .btn{background:#51BB8A;border-color:#51BB8A;color:#06141F}.cta .btn.ghost{background:transparent;color:#fff;border-color:#5C7C95}
+@media (max-width:760px){.sg{grid-template-columns:minmax(0,1fr);padding:20px;gap:18px}.sg .e{display:contents}.sg .btn{order:3}.sg li{grid-template-columns:6.4em minmax(0,1fr)}.sg li b{font-size:1.2rem}}
+@media (prefers-reduced-motion:reduce){.q{transition:none}.q:hover{transform:none}}
+</style><h1>Dados do mercado farmacêutico brasileiro</h1>
+<p class="act">Escolha a pergunta e vá direto ao painel. São dados públicos da ANVISA, do Diário Oficial e das compras do governo, que a Shinrai coleta e organiza.</p>
+<div class="qs"><a class="q" href="https://shinrai.com.br/noticias/painel-registros/"><h3>Quem já tem registro no Brasil?</h3><p>Registros novos, negados e cancelados, por empresa, medicamento e categoria.</p><span class="v"><span><b>85.760</b> registros ativos</span><em>Abrir →</em></span></a><a class="q" href="https://shinrai.com.br/noticias/painel-fila-analise/"><h3>Quanto tempo um pedido espera na ANVISA?</h3><p>Todos os pedidos de registro na fila, com data de entrada e situação.</p><span class="v"><span><b>524</b> pedidos na fila</span><em>Abrir →</em></span></a><a class="q" href="https://shinrai.com.br/noticias/painel-lista-analise/"><h3>Quem está pedindo CBPF e CADIFA?</h3><p>Certificação de fábricas no exterior, insumos farmacêuticos e análise de qualidade.</p><span class="v"><span><b>1.342</b> processos na lista</span><em>Abrir →</em></span></a><a class="q" href="https://shinrai.com.br/noticias/painel-licitacoes-medicamentos/"><h3>O que o governo está comprando agora?</h3><p>Licitações abertas, preços pagos e quem venceu, em todo o país.</p><span class="v"><span><b>534</b> compras abertas</span><em>Abrir →</em></span></a><a class="q" href="https://shinrai.com.br/noticias/painel-normas/"><h3>Quais regras valem para o meu produto?</h3><p>RDCs, INs e portarias da ANVISA, com o que mudou e o que foi revogado.</p><span class="v"><span><b>1.125</b> normas em vigor</span><em>Abrir →</em></span></a><a class="q" href="https://shinrai.com.br/#contato-sec"><h3>Vale a pena entrar com o meu produto?</h3><p>Cruzamos registros, fila e compras para a sua lista de moléculas e mostramos onde há espaço.</p><span class="v"><span>Resposta em até um dia útil</span><em>Falar com a Shinrai →</em></span></a></div>
+<h2 class="sec" id="segmentos">Por segmento</h2><p>O que aparece quando se cruzam registros, fila e compras públicas.</p>
+<nav class="sgn" aria-label="Segmentos"><a href="#oncologicos">Oncológicos</a><a href="#biossimilares">Biossimilares</a><a href="#genericos">Genéricos e similares</a><a href="#injetaveis">Injetáveis</a><a href="#otc">Isentos de prescrição (OTC)</a></nav>
+<section class="sg" id="oncologicos"><div class="e"><div><h3>Oncológicos</h3><p class="d">O governo compra muito, e boa parte das moléculas ainda tem uma única empresa com registro.</p></div><a class="btn ghost" href="https://shinrai.com.br/noticias/painel-licitacoes-medicamentos/">Ver as compras de oncológicos</a></div><ul><li><b>56</b><span>de 90 moléculas têm só uma empresa com registro ativo</span></li><li><b>R$ 4,73 bi</b><span>comprados dessas moléculas, 2024–2026</span></li><li><b>R$ 6,29 bi</b><span>em compras públicas, 2024–2026</span></li></ul></section><section class="sg" id="biossimilares"><div class="e"><div><h3>Biossimilares</h3><p class="d">Alguns anticorpos já têm uma dezena de concorrentes. A maioria ainda não tem nenhum.</p></div><a class="btn ghost" href="https://shinrai.com.br/noticias/painel-registros/">Ver quem tem registro</a></div><ul><li><b>42</b><span>de 58 anticorpos e proteínas de fusão comprados têm uma só empresa registrada</span></li><li><b>9</b><span>já têm cinco empresas ou mais</span></li><li><b>R$ 11,39 bi</b><span>em compras públicas, 2024–2026</span></li></ul></section><section class="sg" id="genericos"><div class="e"><div><h3>Genéricos e similares</h3><p class="d">Existem duas filas: a do dossiê completo e a do clone, que copia um processo matriz.</p></div><a class="btn ghost" href="https://shinrai.com.br/noticias/painel-fila-analise/">Ver a fila</a></div><ul><li><b>259 dias</b><span>é a espera mediana, até agora, dos 251 pedidos com dossiê completo na fila</span></li><li><b>47 dias</b><span>é a dos 198 pedidos de clone</span></li><li><b>64</b><span>empresas disputam a fila do dossiê completo</span></li></ul></section><section class="sg" id="injetaveis"><div class="e"><div><h3>Injetáveis</h3><p class="d">Há licitação que termina sem vencedor, e poucas fábricas estrangeiras de estéreis esperando certificação.</p></div><a class="btn ghost" href="https://shinrai.com.br/noticias/painel-lista-analise/">Ver pedidos de CBPF</a></div><ul><li><b>13%</b><span>dos itens injetáveis em pregões recentes já encerrados ficaram sem vencedor (137 de 1.032)</span></li><li><b>7</b><span>dos 9 pedidos de CBPF de fábricas de medicamentos no exterior aguardando inspeção são de produtos estéreis</span></li></ul></section><section class="sg" id="otc"><div class="e"><div><h3>Isentos de prescrição (OTC)</h3><p class="d">Medicamentos de baixo risco que estão na lista da ANVISA são notificados, sem o processo de registro.</p></div><a class="btn ghost" href="https://shinrai.com.br/noticias/painel-normas/">Ver as normas</a></div><ul><li><b>1.877</b><span>medicamentos de baixo risco com notificação ativa</span></li><li><b>168</b><span>empresas usam esse caminho</span></li><li><b>RDC 576</b><span>de 2021 define as regras; a lista está na IN 106/2021 e muda com o tempo</span></li></ul></section>
+<section class="cta"><h2>Quer isso para as suas moléculas?</h2>
+<p>Mande a lista. A Shinrai devolve quem já tem registro, quem está na fila e o que o governo paga, com o caminho regulatório de cada uma.</p>
+<a class="btn" href="https://shinrai.com.br/#contato-sec">Falar com um especialista</a><a class="btn ghost" href="https://shinrai.com.br/premium/">Conhecer o Premium</a></section>
+<p class="note">Fontes: ANVISA (dados abertos até 18/12/2026; consultas de fila e lista em 14/12/2026), PNCP e Medicamentos Transparentes (Transparência Brasil e Open Contracting, CC BY 4.0). Compras: valores homologados dos 400 princípios ativos mais comprados em cada ano; em registro de preços, o valor é o máximo contratado. Injetáveis: 127 pregões recentes com todos os itens concluídos. “Uma empresa” quer dizer uma empresa com registro ativo; patentes e exclusividades precisam ser verificadas caso a caso.</p>
+</main>
+<footer><div class="fwrap"><span>© Shinrai Pharma Consulting · CNPJ 27.378.701/0001-15 · São Paulo</span><span><a href="https://shinrai.com.br/">shinrai.com.br</a> · <a href="https://shinrai.com.br/en/">English</a> · <a href="https://shinrai.com.br/termos/">Termos</a> · <a href="https://shinrai.com.br/privacidade/">Privacidade</a></span></div></footer>
+<script>(()=>{const n=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+document.addEventListener('input',e=>{const f=e.target.closest('.flt');if(!f)return;const t=document.getElementById(f.dataset.for);if(!t)return;
+const q=n(f.querySelector('input[type=search]').value).trim(),sel=[...f.querySelectorAll('select')],dk=f.dataset.dk;
+const de=(f.querySelector('input[data-d=de]')||{}).value||'',ate=(f.querySelector('input[data-d=ate]')||{}).value||'';let k=0,all=0;
+for(const tr of t.tBodies[0].rows){all++;const dt=dk?(tr.dataset[dk]||''):'';
+const ok=(!q||n(tr.textContent).includes(q))&&sel.every(s=>!s.value||(tr.dataset[s.dataset.k]||'').split('|').includes(s.value))&&(!de||dt>=de)&&(!ate||(dt&&dt<=ate));tr.hidden=!ok;if(ok)k++}
+f.querySelector('.cnt').textContent=f.dataset.cnt.replace('{n}',k).replace('{t}',all);
+const em=t.parentElement.nextElementSibling;if(em&&em.classList.contains('empty'))em.hidden=k>0;});
+const key=c=>{const x=(c.dataset.s||c.textContent).trim(),m=x.match(/^(\d{2})\/(\d{2})\/(\d{4})/);if(m)return m[3]+m[2]+m[1];
+const v=x.replace(/\./g,'').replace(',','.');return /^-?\d+(\.\d+)?$/.test(v)?parseFloat(v):n(x)};
+document.addEventListener('click',e=>{const a=e.target.closest('.tabs[data-abas] a');if(!a)return;const d=document.getElementById(a.hash.slice(1));if(!d)return;e.preventDefault();
+a.parentElement.querySelectorAll('a').forEach(x=>{x.classList.toggle('on',x===a);const y=document.getElementById(x.hash.slice(1));if(y)y.classList.toggle('per-off',x!==a)})});
+(()=>{const o=document.querySelector('.pns a.on');if(o)o.parentElement.scrollLeft=o.offsetLeft-o.parentElement.offsetLeft-16})();
+document.addEventListener('click',e=>{const th=e.target.closest('table.srt th');if(!th)return;const t=th.closest('table'),i=[...th.parentElement.children].indexOf(th),
+d=th.dataset.o==='a'?-1:1;[...th.parentElement.children].forEach(h=>delete h.dataset.o);th.dataset.o=d>0?'a':'d';
+const rs=[...t.tBodies[0].rows];rs.sort((a,b)=>{const x=key(a.cells[i]),y=key(b.cells[i]);return (x>y?1:x<y?-1:0)*d});rs.forEach(r=>t.tBodies[0].appendChild(r));});})();</script>
+</body>
+</html>
