@@ -33,6 +33,10 @@ a{color:var(--blue)}
 .top nav a:hover{background:var(--tint)}.top nav a.on{color:var(--blue);background:var(--tint)}
 .top nav a.lang{font-family:var(--mono);font-size:.78rem;border:1px solid var(--line);margin-left:6px}
 @media (max-width:430px){.top nav{gap:0;flex-wrap:nowrap}.top nav a[href]{padding:6px 5px;font-size:.8rem}}@media (max-width:760px){.top nav a.opt{display:none}.brand span{display:none}.top nav{flex-wrap:nowrap}.top nav a{padding:6px 8px;font-size:.85rem}}
+.pns{border-bottom:1px solid var(--line);background:var(--surface)}
+.pns div{max-width:1120px;margin:0 auto;padding:0 16px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.pns div::-webkit-scrollbar{display:none}
+.pns a{flex:none;color:var(--muted);text-decoration:none;font-size:.88rem;font-weight:500;padding:12px 10px 10px;border-bottom:2px solid transparent}
+.pns a:hover{color:var(--blue)}.pns a.on{color:var(--navy);font-weight:600;border-bottom-color:var(--green)}
 main,.fwrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 main{padding-top:36px;padding-bottom:24px}
 .kicker{font-family:var(--mono);color:var(--green);font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;margin:0}
@@ -49,9 +53,9 @@ footer{background:var(--surface);border-top:1px solid var(--line);margin-top:2.5
 .fwrap{padding-top:22px;padding-bottom:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--blue)}
 
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:1em 0 2em}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:1em 0 2em}
 .kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.kpi b{display:block;font-family:var(--display);color:var(--navy);font-size:1.7rem;line-height:1.1;font-variant-numeric:tabular-nums}.kpi span{color:var(--muted);font-size:.85rem}
+.kpi b{display:block;font-family:var(--display);color:var(--navy);font-size:clamp(1.15rem,5.4vw,1.7rem);white-space:nowrap;line-height:1.15;font-variant-numeric:tabular-nums}.kpi span{color:var(--muted);font-size:.85rem}
 section.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:0 0 18px}
 section.box h2{font-size:1.15rem;margin:0 0 .2em}section.box p.sub{color:var(--muted);font-size:.85rem;margin:0 0 1em}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
@@ -64,6 +68,7 @@ table.per{table-layout:fixed;min-width:620px}
 table.per th,table.per td{text-align:center}table.per th:first-child,table.per td:first-child{text-align:left}
 table.per th{vertical-align:bottom;line-height:1.25;hyphens:auto;overflow-wrap:anywhere}table.per td.t,table.per th.t{font-weight:700;color:var(--navy)}
 h3.pert{font-size:.95rem;margin:1.2em 0 .3em}p.since{color:var(--muted);font-size:.85rem;margin:.2em 0 .6em}
+@media (max-width:480px){.kpis{grid-template-columns:1fr 1fr}.kpi{padding:12px}}
 @media (max-width:700px){table.per{min-width:0;table-layout:auto}table.per colgroup,table.per thead{display:none}
 table.per,table.per tbody,table.per tr,table.per td{display:block;width:100%}
 table.per tr{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 10px;background:var(--bg)}
@@ -73,6 +78,12 @@ table.per td.p{display:block;text-align:left;font-weight:700;color:var(--navy);b
 table.per td.t{border-top:1px solid var(--line);padding-top:6px;margin-top:2px}}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.tabs a{font-size:.85rem;padding:4px 10px;border-radius:999px;
 background:var(--tint);color:var(--blue);text-decoration:none;font-weight:600}
+.hb{display:grid;gap:7px;font-size:.86rem;max-width:760px}.hb>div{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:10px;align-items:center}
+.hb .n{color:var(--ink);text-align:right;line-height:1.25;overflow-wrap:anywhere}.hb .b{display:flex;align-items:center;gap:8px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hb i{display:block;height:15px;min-width:2px;border-radius:3px}
+.cc{overflow-x:auto;direction:rtl}.cc svg{direction:ltr;display:block}
+@media (max-width:700px){.cc svg{min-width:680px}.hb>div{grid-template-columns:minmax(0,1fr);gap:2px}.hb .n{text-align:left}}
+.per-off{display:none}.tabs a.on{background:var(--blue);color:#fff}
 .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin:.2em 0 .6em}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 svg text{font-family:var(--body)}svg text.ax{fill:var(--muted)}svg text.lb{fill:var(--ink)}svg line.gr{stroke:var(--line)}
@@ -95,8 +106,9 @@ svg text{font-family:var(--body)}svg text.ax{fill:var(--muted)}svg text.lb{fill:
 
 <header class="top"><div class="hwrap">
 <a class="brand" href="https://shinrai.com.br/en/"><img src="https://shinrai.com.br/noticias/assets/shield.png" alt="" width="54" height="56"><span>Shinrai Pharma<small>信頼 · REGULATORY CONSULTING</small></span></a>
-<nav aria-label="Menu"><a class="opt" href="https://shinrai.com.br/en/">Home</a><a href="https://shinrai.com.br/noticias/">News</a><a href="https://shinrai.com.br/noticias/en/painel-registros/">Registrations</a><a href="https://shinrai.com.br/noticias/en/painel-normas/">Regulations</a><a href="https://shinrai.com.br/noticias/en/painel-licitacoes-medicamentos/">Tenders</a><a class="opt" href="https://shinrai.com.br/en/#premium">Premium</a><a class="lang" href="https://shinrai.com.br/noticias/painel-fila-analise/" hreflang="pt-BR">PT</a></nav>
+<nav aria-label="Menu"><a class="opt" href="https://shinrai.com.br/en/">Home</a><a href="https://shinrai.com.br/noticias/">News</a><a href="https://shinrai.com.br/noticias/en/dados-mercado/">Market data</a><a class="opt" href="https://shinrai.com.br/en/premium/">Premium</a><a class="lang" href="https://shinrai.com.br/noticias/painel-fila-analise/" hreflang="pt-BR">PT</a></nav>
 </div></header>
+<nav class="pns" aria-label="Dashboards"><div><a href="https://shinrai.com.br/noticias/en/dados-mercado/">Overview</a><a href="https://shinrai.com.br/noticias/en/painel-registros/">Registrations</a><a href="https://shinrai.com.br/noticias/en/painel-fila-analise/" class=on aria-current=page>ANVISA queue</a><a href="https://shinrai.com.br/noticias/en/painel-lista-analise/">GMP and CADIFA</a><a href="https://shinrai.com.br/noticias/en/painel-licitacoes-medicamentos/">Public tenders</a><a href="https://shinrai.com.br/noticias/en/painel-normas/">Regulations</a></div></nav>
 <main>
 <h1>ANVISA review queue: drug registration</h1><p class="sub">Drugs › Registration › Clones, Generics and Similars, Innovators and New. Collected on 14/12/2026 from consultas.anvisa.gov.br, updated every Friday.</p>
 <div class="kpis"><div class="kpi"><b>524</b><span>Applications in queue</span></div><div class="kpi"><b>94</b><span>Companies</span></div><div class="kpi"><b>02/04/2012</b><span>Oldest entry</span></div><div class="kpi"><b>0</b><span>With RE already published</span></div><div class="kpi"><b>198</b><span>Subqueue Clones</span></div><div class="kpi"><b>251</b><span>Subqueue Generics and Similars</span></div><div class="kpi"><b>47</b><span>Subqueue Innovators</span></div><div class="kpi"><b>28</b><span>Subqueue New</span></div></div>
@@ -126,6 +138,9 @@ f.querySelector('.cnt').textContent=f.dataset.cnt.replace('{n}',k).replace('{t}'
 const em=t.parentElement.nextElementSibling;if(em&&em.classList.contains('empty'))em.hidden=k>0;});
 const key=c=>{const x=(c.dataset.s||c.textContent).trim(),m=x.match(/^(\d{2})\/(\d{2})\/(\d{4})/);if(m)return m[3]+m[2]+m[1];
 const v=x.replace(/\./g,'').replace(',','.');return /^-?\d+(\.\d+)?$/.test(v)?parseFloat(v):n(x)};
+document.addEventListener('click',e=>{const a=e.target.closest('.tabs[data-abas] a');if(!a)return;const d=document.getElementById(a.hash.slice(1));if(!d)return;e.preventDefault();
+a.parentElement.querySelectorAll('a').forEach(x=>{x.classList.toggle('on',x===a);const y=document.getElementById(x.hash.slice(1));if(y)y.classList.toggle('per-off',x!==a)})});
+(()=>{const o=document.querySelector('.pns a.on');if(o)o.parentElement.scrollLeft=o.offsetLeft-o.parentElement.offsetLeft-16})();
 document.addEventListener('click',e=>{const th=e.target.closest('table.srt th');if(!th)return;const t=th.closest('table'),i=[...th.parentElement.children].indexOf(th),
 d=th.dataset.o==='a'?-1:1;[...th.parentElement.children].forEach(h=>delete h.dataset.o);th.dataset.o=d>0?'a':'d';
 const rs=[...t.tBodies[0].rows];rs.sort((a,b)=>{const x=key(a.cells[i]),y=key(b.cells[i]);return (x>y?1:x<y?-1:0)*d});rs.forEach(r=>t.tBodies[0].appendChild(r));});})();</script>
